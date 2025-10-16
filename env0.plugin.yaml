@@ -7,5 +7,5 @@ run:
   exec: |
     echo $giliaddvar
     echo "123"
-    
+    f
     echo "123"
